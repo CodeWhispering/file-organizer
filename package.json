@@ -1,0 +1,32 @@
+{
+  "name": "file-organizer",
+  "version": "1.0.0",
+  "description": "Gaveta: organiza pastas como Downloads por tipo de arquivo, com simulação antes, conflitos de nome sem sobrescrever, duplicados separados, histórico e desfazer. Linha de comando e painel local. Node.js sem dependências de produção.",
+  "type": "module",
+  "private": true,
+  "author": "NullVulp",
+  "license": "MIT",
+  "bin": {
+    "gaveta": "bin/gaveta.js"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "gaveta": "node bin/gaveta.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/sometype-mono": "^5.3.1"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
