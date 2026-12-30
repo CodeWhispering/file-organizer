@@ -4,7 +4,7 @@
   "description": "Gaveta: organiza pastas como Downloads por tipo de arquivo, com simulação antes, conflitos de nome sem sobrescrever, duplicados separados, histórico e desfazer. Linha de comando e painel local. Node.js sem dependências de produção.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "bin": {
     "gaveta": "bin/gaveta.js"

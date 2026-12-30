@@ -2,7 +2,7 @@
 
 # Gaveta — organizador de arquivos
 
-[![Testes](https://github.com/NullVulp/file-organizer/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/file-organizer/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/file-organizer/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/file-organizer/actions/workflows/testes.yml)
 
 Organiza pastas bagunçadas, como Downloads e Área de Trabalho, separando os arquivos por tipo: Imagens, PDFs, Documentos, Planilhas, Instaladores e assim por diante. **Primeiro mostra o que vai fazer**, nunca sobrescreve nem apaga nada e **desfaz** com um clique.
 
